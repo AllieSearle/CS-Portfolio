@@ -9,7 +9,7 @@ I am currently pursuing an Associate degree in Computer Science. This portfolio 
 
 This project demonstrates my understanding of Agile and Scrum practices. It includes a sprint review and retrospective that reflect on the development process, team collaboration, and areas for improvement.
 
-Full Project: (I will upload and link the file here) 
+Full Project: 📄 [View Full Project](https://github.com/AllieSearle/CS-Portfolio/blob/main/CS250%20Final%20Project.docx)
 
 --
 
