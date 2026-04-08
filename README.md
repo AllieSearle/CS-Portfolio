@@ -13,20 +13,13 @@ Full Project: 📄 [View Full Project](https://github.com/AllieSearle/CS-Portfol
 
 --
 
-## Project Summary
-This project focused on applying Agile and Scrum methodologies to complete a structured development process. The goal was to plan, execute, and reflect on a project using sprint-based development.
+## Course Reflection Questions
 
-## What I Did Well
-I did well in organizing my work and following Agile practices such as sprint planning and reflection. I was able to break down tasks into manageable steps and stay consistent throughout the project.
+### Interpreting User Needs
+Interpreting user needs involves understanding the problem from the user’s perspective and translating those needs into functional requirements. Creating user stories helps by breaking down requirements into smaller, user-focused tasks that guide development and ensure the final product meets user expectations.
 
-## Areas for Improvement
-One area I could improve is optimizing my code and refining efficiency. I could also enhance deocumentation and make my code more detailed and user-friendly.
+### Approach to Developing Programs
+I approach developing programs by breaking down complex problems into smaller, manageable steps. Agile processes such as sprint planning, iterative development, and regular feedback help ensure steady progress and allow for flexibility. In future development work, I plan to continue using Agile practices to improve efficiency and adaptability.
 
-## Challenges and Solutions
-Some parts of the project were challenging, especially with organizing the workflow and ensuring everything aligned with Agile practices. I overcame this by reviewing course materials and using structured planning techniques. 
-
-## Transferable Skills
-This project helped me build skills in problem-solving, organization, and Agile development. These skills will be useful in future coursework and real-world programming environments. 
-
-## Maintainabiliy and Readability 
-I focused on keeping my work organized and easy to follow using clear structure and consistent formatting helped make the project more readable and easy to maintain. 
+### Being a Good Team Member
+Being a good team member in software development means communicating clearly, collaborating with others, and being open to feedback. It also involves being reliable, completing assigned tasks, and supporting the team to achieve shared goals.
