@@ -5,7 +5,9 @@ I am currently pursuing an Associate degree in Computer Science. This portfolio 
 
 --
 
-## Project: Sprint Review and Retrospective
+## CS 250: Software Development Lifecycle
+
+### Project: Sprint Review and Retrospective
 
 This project demonstrates my understanding of Agile and Scrum practices. It includes a sprint review and retrospective that reflect on the development process, team collaboration, and areas for improvement.
 
@@ -26,6 +28,17 @@ Being a good team member in software development means communicating clearly, co
 
 
 --
+
+## CS 210: Programming Languages
+
+### Project: Corner Grocer Program
+
+This project is a C++ program that reads grocery purchase data from a file and analyzes the frequency of each item. The program allows users to search for item frequencies and view a histogram, helping to visualize purchase trends.
+
+
+This project is a C++ program that reads grocery purchase data from a file and analyzes the frequency of each item. The program allows users to search for item frequencies and view a histogram, helping to visualize purchase trends.
+
+Full Project: 📁 [View CS210 Corner Grocer Project](https://github.com/AllieSearle/CS-Portfolio/tree/main/CS210%20-%20Corner_Grocer)
 
 ## CS 210 Reflection
 
