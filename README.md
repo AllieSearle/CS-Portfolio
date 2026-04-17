@@ -15,7 +15,7 @@ Full Project: 📄 [View Full Project](https://github.com/AllieSearle/CS-Portfol
 
 --
 
-## Course Reflection Questions
+##  CS 250 Reflection
 
 ### Interpreting User Needs
 Interpreting user needs involves understanding the problem from the user’s perspective and translating those needs into functional requirements. Creating user stories helps by breaking down requirements into smaller, user-focused tasks that guide development and ensure the final product meets user expectations.
@@ -32,9 +32,6 @@ Being a good team member in software development means communicating clearly, co
 ## CS 210: Programming Languages
 
 ### Project: Corner Grocer Program
-
-This project is a C++ program that reads grocery purchase data from a file and analyzes the frequency of each item. The program allows users to search for item frequencies and view a histogram, helping to visualize purchase trends.
-
 
 This project is a C++ program that reads grocery purchase data from a file and analyzes the frequency of each item. The program allows users to search for item frequencies and view a histogram, helping to visualize purchase trends.
 
