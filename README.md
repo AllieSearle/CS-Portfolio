@@ -23,3 +23,26 @@ I approach developing programs by breaking down complex problems into smaller, m
 
 ### Being a Good Team Member
 Being a good team member in software development means communicating clearly, collaborating with others, and being open to feedback. It also involves being reliable, completing assigned tasks, and supporting the team to achieve shared goals.
+
+
+--
+
+## CS 210 Reflection
+
+### Summary of Project
+This project focused on developing a C++ program that reads grocery purchase data from a file and analyzes the frequency of each item. The program allows users to search for item frequencies and view a histogram, helping to visualize purchase trends.
+
+### What I Did Well
+I did well organizing my code using classes and separating functionality into multiple files. This made the program easier to read and maintain. I also successfully implemented file reading and data storage.
+
+### Improvements
+I could improve my code by making it more efficient and adding additional error handling. For example, I could improve input validation and optimize how data is stored and accessed.
+
+### Challenges
+One of the most challenging parts was working with file input and ensuring the data was read and processed correctly. I overcame this by testing my code frequently and reviewing examples.
+
+### Transferable Skills
+This project helped me develop skills in C++ programming, file handling, and object-oriented design. These skills can be applied to future programming projects and coursework.
+
+### Maintainability
+I made the program maintainable by organizing code into separate files, using clear function names, and adding comments. This makes it easier to update and understand in the future.
