@@ -56,3 +56,40 @@ This project helped me develop skills in C++ programming, file handling, and obj
 
 ### Maintainability
 I made the program maintainable by organizing code into separate files, using clear function names, and adding comments. This makes it easier to update and understand in the future.
+
+
+# CS 230: Operating Platforms
+
+## Project: The Gaming Room Software Design
+
+This project focused on designing a scalable web-based version of *Draw It or Lose It* for The Gaming Room. The project included analyzing operating systems, system architecture, memory and storage management, and creating UML diagrams to support the software design process.
+
+**Full Project:** [View CS 230 Software Design Document](CS%20230%20Project%20Software%20Design%20(2).docx)
+
+
+## CS 230 Reflection
+
+### Briefly summarize The Gaming Room client and their software requirements.
+
+The Gaming Room wanted to expand their game, *Draw It or Lose It*, from a single-platform application to a web-based application that could support multiple operating systems and devices. The software needed to be scalable, secure, and capable of supporting multiple users simultaneously while efficiently managing a large image library.
+
+### What did you do particularly well in developing this documentation?
+
+I did particularly well in analyzing system requirements and recommending technologies that would best support the client's needs. I also created UML diagrams, including use case and sequence diagrams, that helped visualize system interactions and functionality.
+
+### What about the process of working through a design document did you find helpful when developing the code?
+
+Working through the design document helped me understand the application's requirements before implementation. The design process provided a roadmap for development and made it easier to organize ideas, identify system interactions, and plan for future scalability.
+
+### If you could choose one part of your work on these documents to revise, what would you pick? How would you improve it?
+
+If I could revise one part of my work, I would spend more time refining the system diagrams and adding additional details to illustrate more edge cases and interactions. This would provide a more complete representation of the system and improve communication among stakeholders and developers.
+
+### How did you interpret the user's needs and implement them into your software design? Why is it important to consider the user's needs?
+
+I interpreted the user's needs by carefully reviewing the client's requirements and focusing on scalability, security, performance, and usability. These needs influenced my recommendations for the operating platform, storage management, and overall system architecture. Considering the user's needs is important because software is most successful when it effectively solves the user's problems and provides a positive experience.
+
+### How did you approach designing software? What techniques or strategies would you use in the future to analyze and design a similar software application?
+
+My approach to designing software involved gathering requirements, analyzing possible solutions, and comparing their advantages and disadvantages. I used design documentation and UML diagrams to organize my thoughts and communicate system behavior. In the future, I would continue using these techniques while also incorporating additional stakeholder feedback and iterative design practices to improve the overall quality and maintainability of the software.
+
