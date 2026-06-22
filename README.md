@@ -93,3 +93,37 @@ I interpreted the user's needs by carefully reviewing the client's requirements 
 
 My approach to designing software involved gathering requirements, analyzing possible solutions, and comparing their advantages and disadvantages. I used design documentation and UML diagrams to organize my thoughts and communicate system behavior. In the future, I would continue using these techniques while also incorporating additional stakeholder feedback and iterative design practices to improve the overall quality and maintainability of the software.
 
+
+# CS 255: System Analysis and Design
+
+## Project: DriverPass System Design
+
+This project focused on designing a system for DriverPass, a company that wanted to provide online driver's education courses and on-the-road training for students preparing for their driver's license exams. The project included creating business requirements, UML diagrams, and a complete system design document to address the client's needs.
+
+**Full Project:** [View CS 255 Business Requirements Document](CS%20255%20Business%20Requirements%20Document%20%281%29.docx)
+
+**Full Project:** [View CS 255 System Design Document](CS%20255%20System%20Design%20Document%20AC%282%29.docx)
+
+## CS 255 Reflection
+
+### Briefly summarize the DriverPass project. Who was the client? What type of system did they want you to design?
+
+DriverPass was a company seeking to improve driver's education by providing online courses, practice exams, and scheduling for behind-the-wheel training. The client wanted a web-based system that would allow students to register for courses, schedule appointments, take practice tests, and track their progress while allowing administrators and instructors to manage the system efficiently.
+
+### What did you do particularly well?
+
+I did particularly well in analyzing the client's requirements and translating them into system components and UML diagrams. I was able to identify the needs of different users and design a system that addressed usability, scalability, and functionality requirements.
+
+### If you could choose one part of your work on these documents to revise, what would you pick? How would you improve it?
+
+If I could revise one part of my work, I would expand the UML diagrams to include additional details and alternative scenarios. This would provide a more complete representation of the system and improve communication among stakeholders and developers.
+
+### How did you interpret the user's needs and implement them into your system design? Why is it important to consider the user's needs when designing?
+
+I interpreted the user's needs by carefully reviewing the business requirements and focusing on features that would improve usability and efficiency. These requirements guided my design decisions and ensured that the system met the needs of students, instructors, and administrators. Considering the user's needs is essential because successful systems are designed to solve real problems and provide a positive user experience.
+
+### How do you approach designing software? What techniques or strategies would you use in the future to analyze and design a system?
+
+My approach to designing software begins with gathering requirements and understanding the client's goals. I then use UML diagrams, system documentation, and iterative analysis to organize ideas and evaluate solutions. In the future, I would continue using these techniques while seeking additional stakeholder feedback to improve the quality and maintainability of the system.
+
+
