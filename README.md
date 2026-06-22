@@ -69,7 +69,7 @@ This project focused on designing a scalable web-based version of *Draw It or Lo
 
 ## CS 230 Reflection
 
-### Briefly summarize The Gaming Room client and their software requirements.
+**Briefly summarize The Gaming Room client and their software requirements.**
 
 The Gaming Room wanted to expand their game, *Draw It or Lose It*, from a single-platform application to a web-based application that could support multiple operating systems and devices. The software needed to be scalable, secure, and capable of supporting multiple users simultaneously while efficiently managing a large image library.
 
