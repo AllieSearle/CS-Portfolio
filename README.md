@@ -162,3 +162,40 @@ This project expanded my approach to software development by showing me the impo
 My work on this project reinforced the importance of organizing code into clear functions and classes, using descriptive names, adding useful comments, and separating different responsibilities within a program. In Project Two, I separated tasks such as file loading, validation, searching, displaying course information, and menu handling. This makes the code easier to understand, test, and modify. I also included input validation and error handling so the program can respond appropriately to unexpected input, making the program more reliable and adaptable.
 
 
+# CS 320: Software Testing, Automation, and Quality Assurance
+
+## Project Artifacts
+
+### Project One: Contact Service
+
+Project One demonstrates my ability to create and test a Java contact service based on specific software requirements. The project includes the Contact class, ContactService class, and JUnit tests used to verify the functionality of both classes.
+
+**Project One Files:**
+
+* [Contact.java](Contact.java)
+* [ContactService.java](ContactService.java)
+* [ContactTest.java](ContactTest.java)
+* [ContactServiceTest.java](ContactServiceTest.java)
+
+### Project Two: Summary and Reflections Report
+
+Project Two reflects on the software testing techniques used throughout the course, including unit testing, positive and negative testing, and boundary value testing. The report also evaluates test coverage, software requirements, developer bias, testing discipline, and approaches to maintaining software quality.
+
+**Project Two:** [View Summary and Reflections Report](CS320%20Project%20Two%20Summary%20and%20Reflection%20Report%288%29.docx)
+
+## CS 320 Reflection
+
+### How can I ensure that my code, program, or software is functional and secure?
+
+I can ensure that software is functional and secure by developing tests directly from the software requirements and testing both expected and unexpected inputs. Throughout this course, I used JUnit tests to verify individual classes and service operations and used positive, negative, and boundary value testing to determine whether the software behaved correctly under different conditions. I also tested validation requirements, such as maximum field lengths, null values, duplicate IDs, and invalid dates. Testing these conditions helps identify defects before they affect other parts of the software and provides greater confidence that the program behaves as intended. Maintaining disciplined testing practices and addressing defects as they are discovered also helps prevent technical debt and improves the reliability and security of the software.
+
+### How do I interpret user needs and incorporate them into a program?
+
+I interpret user needs by carefully reviewing the software requirements and translating each requirement into specific program behavior. During the projects in this course, requirements such as field-length restrictions, unique IDs, valid phone numbers, and acceptable appointment dates determined both how the program was implemented and how it was tested. Creating tests directly from these requirements helped verify that the software handled valid information correctly while rejecting information that did not meet the requirements. This approach helps ensure that development decisions remain focused on what the user and system actually require instead of relying only on assumptions about how the program should behave.
+
+### How do I approach designing software?
+
+I approach software design by first understanding the requirements and then breaking the problem into smaller components with clearly defined responsibilities. I consider how each class or service should function, how its data should be validated, and how I can test its behavior independently. This course reinforced the importance of considering testing during development rather than waiting until a program is complete. Writing focused unit tests as features are developed makes problems easier to identify and helps produce code that is reliable, maintainable, and easier to modify. In future projects, I will continue using requirements-based testing, regular code review, and consistent testing practices throughout the development process.
+
+
+
