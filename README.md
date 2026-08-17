@@ -127,3 +127,38 @@ I interpreted the user's needs by carefully reviewing the business requirements 
 My approach to designing software begins with gathering requirements and understanding the client's goals. I then use UML diagrams, system documentation, and iterative analysis to organize ideas and evaluate solutions. In the future, I would continue using these techniques while seeking additional stakeholder feedback to improve the quality and maintainability of the system.
 
 
+# CS 300: Data Structures and Algorithms
+
+## Project Artifacts
+
+**Project One:** [Runtime and Memory Analysis](CS300%20Project%20One%20Runtime%20Analysis%20%281%29.docx)
+
+This artifact compares the use of vectors, hash tables, and binary search trees for storing and accessing course information. The analysis considers the runtime performance, advantages, and disadvantages of each data structure and explains why a binary search tree is an appropriate choice for the advising program.
+
+**Project Two:** [ABCU Advising Assistance Program](ProjectTwo.cpp)
+
+This project is a C++ program that loads course information from a file, stores the information in a binary search tree, displays the courses in alphanumeric order, and allows users to search for individual courses and their prerequisites.
+
+## CS 300 Reflection
+
+### What was the problem you were solving in the projects for this course?
+
+The projects focused on developing a solution for ABCU's Computer Science advising program. The goal was to determine an appropriate data structure for storing course information and then develop a working program that could load course data, display the courses in alphanumeric order, and allow a user to search for a specific course and view its prerequisites. Project One involved comparing different data structures, while Project Two applied that analysis by implementing the advising program in C++.
+
+### How did you approach the problem? Consider why data structures are important to understand.
+
+I approached the problem by first comparing vectors, hash tables, and binary search trees to determine how each structure would affect searching, insertion, memory use, and the ability to display courses in sorted order. Understanding data structures is important because the way information is stored directly affects how efficiently a program can access and organize that information. Based on my analysis, I selected a binary search tree because it provided efficient searching while also allowing the course list to be displayed in alphanumeric order through an in-order traversal.
+
+### How did you overcome any roadblocks you encountered while going through the activities or project?
+
+One challenge was making sure the course data was loaded and processed correctly while also accounting for prerequisites and invalid input. I worked through these issues by breaking the program into smaller functions, testing the different menu options, and adding validation for the input file and user entries. Testing individual parts of the program helped me identify problems more easily instead of trying to troubleshoot the entire program at once.
+
+### How has your work on this project expanded your approach to designing software and developing programs?
+
+This project expanded my approach to software development by showing me the importance of considering data structures during the design process rather than simply focusing on getting a program to work. Comparing multiple possible solutions before implementation helped me understand how design decisions can affect efficiency and usability. I also gained more experience planning the structure of a program before writing the final implementation.
+
+### How has your work on this project evolved the way you write programs that are maintainable, readable, and adaptable?
+
+My work on this project reinforced the importance of organizing code into clear functions and classes, using descriptive names, adding useful comments, and separating different responsibilities within a program. In Project Two, I separated tasks such as file loading, validation, searching, displaying course information, and menu handling. This makes the code easier to understand, test, and modify. I also included input validation and error handling so the program can respond appropriately to unexpected input, making the program more reliable and adaptable.
+
+
