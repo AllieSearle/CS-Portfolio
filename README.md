@@ -181,7 +181,7 @@ Project One demonstrates my ability to create and test a Java contact service ba
 
 Project Two reflects on the software testing techniques used throughout the course, including unit testing, positive and negative testing, and boundary value testing. The report also evaluates test coverage, software requirements, developer bias, testing discipline, and approaches to maintaining software quality.
 
-**Project Two:** [View Summary and Reflections Report](CS320%20Project%20Two%20Summary%20and%20Reflection%20Report%288%29.docx)
+**Project Two:** [View Summary and Reflections Report](CS320%20Project%20Two%20Summary%20and%20Reflection%20Report.docx)
 
 ## CS 320 Reflection
 
